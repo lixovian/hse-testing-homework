@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+.pytest_cache/
+.pyrefly/
+*.pyc
+server/db/
+server/logs/
+server/accounts.*
+static-analysis-report.md
